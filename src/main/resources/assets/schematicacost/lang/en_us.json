@@ -1,0 +1,5 @@
+{
+  "schematicacost.cannon.out_of_fuel": "Out of %s",
+  "schematicacost.cannon.fuel_slot": "Add %s to fuel the cannon",
+  "schematicacost.cannon.fuel_level": "%1$s at %2$s%%"
+}

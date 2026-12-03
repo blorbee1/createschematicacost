@@ -7,6 +7,9 @@
     "SchematicannonInventoryMixin",
     "SchematicannonBlockEntityMixin"
   ],
+  "client": [
+    "SchematicannonScreenMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
