@@ -18,7 +18,7 @@ public class CreateSchematicaCost {
     public CreateSchematicaCost(IEventBus modEventBus, ModContainer modContainer) {
         modContainer.registerConfig(ModConfig.Type.COMMON, CommonConfig.getSpec());
 
-        LOGGER.info("Create: Schematica Cost Gantry started");
+        LOGGER.info("Create: Schematica Cost started");
     }
 
     public static Component lang(String path, Object... args) {
