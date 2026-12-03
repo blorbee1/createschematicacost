@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.blorbee.schematicacost.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "schematicacost.refmap.json",
+  "mixins": [
+
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
