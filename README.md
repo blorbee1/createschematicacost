@@ -11,4 +11,4 @@ After starting the game once, edit `config/schematicacost-common.toml`:
 cannonFuel = "minecraft:coal"
 ```
 
-Restart after making changes. The server and client must match
+The server and client must match
